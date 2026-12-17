@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Резюме — Золотов Александр</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    color: #111;
+    background: #e9e1e1;
+    padding: 20px;
+  }
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #f3d9d9;
+    box-shadow: 0 2px 12px rgba(0,0,0,.15);
+  }
+
+  .top {
+    background: #e6b8b8;
+    padding: 14px 18px 12px;
+    border-bottom: 1px solid #888;
+    line-height: 1.4;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .top-text { flex: 1; }
+  .top .name { font-size: 20px; font-weight: 700; }
+  .top p { margin-bottom: 4px; }
+  .top .label { font-weight: 700; text-decoration: underline; }
+  .top a { color: #111; }
+
+  .photo-box {
+    width: 110px;
+    height: 145px;
+    flex-shrink: 0;
+    border: 2px solid #888;
+    background: #eee;
+    overflow: hidden;
+  }
+  .photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    filter: brightness(1.05) contrast(1.03) saturate(0.95);
+  }
+
+  .grid { display: flex; }
+  .col-left {
+    width: 46%;
+    background: #e8c4c4;
+    padding: 14px 16px 20px;
+    border-right: 1px solid #888;
+  }
+  .col-right {
+    width: 54%;
+    background: #f3d9d9;
+    padding: 14px 16px 20px;
+  }
+
+  .block {
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #888;
+  }
+  .block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .block h2 {
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: underline;
+    margin-bottom: 6px;
+  }
+  .block p { line-height: 1.35; margin-bottom: 4px; }
+  .block .muted { font-style: italic; }
+  .arrow { white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="top">
+    <div class="top-text">
+      <div class="name">Золотов Александр</div>
+      <p><span class="label">Фото:</span> 3–4 см (деловое, аккуратное)</p>
+      <p><span class="label">Целевая позиция:</span> «Стажер / младший специалист по специальности 09.02.12»</p>
+      <p><span class="label">Готовность:</span> к стажировке / частичной занятости / полному дню</p>
+    </div>
+    <div class="photo-box">
+      <img
+        src="https://raw.githubusercontent.com/aleksandrzolotov496-glitch/foto/main/2026-12-17_14-52.png"
+        alt="Фото Золотова Александра"
+        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22110%22 height=%22145%22><rect fill=%22%23ccc%22 width=%22110%22 height=%22145%22/><text x=%2255%22 y=%2275%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2214%22>Фото</text></svg>'"
+      >
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="col-left">
+      <div class="block">
+        <h2>Контакты:</h2>
+        <p>Дзержинский,</p>
+        <p><a href="mailto:aleksandrzolotov496@gmail.com">aleksandrzolotov496@gmail.com</a></p>
+      </div>
+      <div class="block">
+        <h2>Навыки:</h2>
+        <p>Сгруппированные навыки (Excel, Windows Server, Python, Figma и т.д.) с честными уровнями</p>
+      </div>
+      <div class="block">
+        <h2>Образование:</h2>
+        <p>Люберецкий техникум имени Героя Советского Союза лётчика-космонавта Ю.А. Гагарина</p>
+        <p>Специальность 09.02.12</p>
+        <p>1 курс, 2029</p>
+        <p>Ключевые дисциплины (3–4)</p>
+        <p>Языки (язык — уровень)</p>
+      </div>
+      <div class="block">
+        <h2>Дополнительная информация:</h2>
+        <p><span class="muted">Кратко:</span> интересы — читаю книги, связанные со специальностью</p>
+        <p>Курсы, сертификаты, олимпиады, хакатоны, достижения и награды.</p>
+      </div>
+    </div>
+
+    <div class="col-right">
+      <div class="block">
+        <h2>Цель и мотивация:</h2>
+        <p>студент 1 курса, ищу стажировку, готов начать с простых задач и учиться у наставника</p>
+      </div>
+      <div class="block">
+        <h2>Проекты:</h2>
+        <p>Учебные проекты и лабораторные работы</p>
+        <p>1–3 проекта по формуле: задача <span class="arrow">→</span> мой вклад <span class="arrow">→</span> инструменты <span class="arrow">→</span> результат <span class="arrow">→</span> подтверждение</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
